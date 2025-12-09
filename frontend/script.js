@@ -1,4 +1,4 @@
-const backendURL = "http://13.61.18.9:5000/api/todos";
+const backendURL = "http://13.61.18.9:5000";
 
 async function loadTodos() {
     const res = await fetch(`${backendURL}/todos`);
